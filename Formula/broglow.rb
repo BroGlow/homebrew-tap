@@ -7,12 +7,12 @@ class Broglow < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/broglow/broglow/releases/download/v1.5.2/broglow-v1.5.2-aarch64-apple-darwin.tar.gz"
-      sha256 "df9dddcfa7be93029daee75ed7dfa4cb2f299d04bdf3744d170271996dce4bae"
+      url "https://github.com/broglow/broglow/releases/download/v1.6.0/broglow-v1.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e0c3fecd607638dc0b9f1c85381f3a46c9abac51e5a9c727ad63a54a0c290fee"
     end
     on_intel do
-      url "https://github.com/broglow/broglow/releases/download/v1.5.2/broglow-v1.5.2-x86_64-apple-darwin.tar.gz"
-      sha256 "f7a96425d1eb4f3011a046607d89013f25251220f9b1cd3101bb1da227b21fee"
+      url "https://github.com/broglow/broglow/releases/download/v1.6.0/broglow-v1.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "c10af67cab0401f39a78f677930c7f854f9c656661d3333c1bd5b31029b23102"
     end
   end
 
@@ -24,12 +24,13 @@ class Broglow < Formula
 
   def caveats
     <<~EOS
-      Finish setup once (registers the coding-agent hooks, installs
-      ~/Applications/BroGlow.app and starts it at login); repeat after upgrades:
-        broglow install
-      Update a lamp over USB with `broglow flash` or the app's Lamp details.
+      Run this after installing or upgrading to configure detected agents,
+      install ~/Applications/BroGlow.app and start it at login.
+        "#{opt_bin}/broglow" install
+      To update a lamp over USB, use Lamp details or this command.
+        "#{opt_bin}/broglow" flash
       Firmware images: #{pkgshare}/firmware
-      Manual: https://broglow.github.io/broglow/docs/
+      Manual: https://broglow.mahenzon.ru/docs/installation/
     EOS
   end
 
