@@ -7,12 +7,12 @@ class Broglow < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/broglow/broglow/releases/download/v1.6.0/broglow-v1.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e0c3fecd607638dc0b9f1c85381f3a46c9abac51e5a9c727ad63a54a0c290fee"
+      url "https://github.com/broglow/broglow/releases/download/v1.6.1/broglow-v1.6.1-aarch64-apple-darwin.tar.gz"
+      sha256 "99414280eb10c07c4e722ec0684e6a5b6ae3bf4a36bda9f0a2737c803aa1b2e1"
     end
     on_intel do
-      url "https://github.com/broglow/broglow/releases/download/v1.6.0/broglow-v1.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c10af67cab0401f39a78f677930c7f854f9c656661d3333c1bd5b31029b23102"
+      url "https://github.com/broglow/broglow/releases/download/v1.6.1/broglow-v1.6.1-x86_64-apple-darwin.tar.gz"
+      sha256 "a5477fb19e300a666e704948674e0f77f8e99b8953ae96c3664d1eece15ceefc"
     end
   end
 
